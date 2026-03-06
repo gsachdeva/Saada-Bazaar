@@ -42,6 +42,7 @@ class LoginScreen extends StatelessWidget {
                 letterSpacing: 0.2),
               ),
             ),
+
             TextFormField(
               decoration: InputDecoration(
                 fillColor: AppColors.White,
@@ -59,7 +60,9 @@ class LoginScreen extends StatelessWidget {
                 ),  
               ),
             ),
+
             SizedBox(height: 16),
+
           Align(
               alignment:Alignment.topLeft,
               child: Text(
@@ -71,6 +74,7 @@ class LoginScreen extends StatelessWidget {
                 letterSpacing: 0.2),
               ),
             ),
+
               TextFormField(
               decoration: InputDecoration(
                 fillColor: AppColors.White,
@@ -107,7 +111,33 @@ class LoginScreen extends StatelessWidget {
                     color: AppColors.White),
                   ),
                 ),
-              )
+              ),
+
+              SizedBox(height: 20),
+              
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Text(
+                    "Don't have an account?",
+                    style: GoogleFonts.getFont("Nunito Sans",fontSize: 14,color:AppColors.Black),
+                  ),
+                  SizedBox(width: 4),
+                  InkWell(
+                    onTap: () {
+                      // Navigate to the registration screen
+                      
+                    },
+                    child: Text(
+                      "Sign Up",
+                      style: GoogleFonts.getFont("Nunito Sans",
+                      fontSize: 14,
+                      color: AppColors.primaryColor,
+                      fontWeight: FontWeight.w600),
+                    ),
+                  ),
+                ],
+              ),    
           ],
         ),
       ),
