@@ -46,7 +46,7 @@ class LoginScreen extends StatelessWidget {
               decoration: InputDecoration(
                 fillColor: AppColors.White,
                 filled: true,
-                hintText: AppStrings.emailHint,
+                labelText: AppStrings.emailHint,
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(8.0),
                 ),
@@ -75,7 +75,7 @@ class LoginScreen extends StatelessWidget {
               decoration: InputDecoration(
                 fillColor: AppColors.White,
                 filled: true,
-                hintText: AppStrings.passwordHint,
+                labelText: AppStrings.passwordHint,
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(8.0),
                 ),
@@ -91,25 +91,23 @@ class LoginScreen extends StatelessWidget {
             ),
             SizedBox(height: 24),
 
-              ElevatedButton(
-                onPressed: () {
-                  // Handle login logic here
-                },
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: AppColors.Black,
-                  padding: EdgeInsets.symmetric(horizontal: 200, vertical: 16),
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(8.0),
+              Container(
+                width: 319,
+                height: 48,
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(8),
+                  gradient: LinearGradient(colors: [AppColors.primaryColor, AppColors.secondaryColor]),
+                ),
+                child: Center(
+                  child: Text(
+                    AppStrings.loginButtonText,
+                    style: GoogleFonts.getFont("Lato",
+                    fontSize: 16,
+                    fontWeight: FontWeight.bold,
+                    color: AppColors.White),
                   ),
                 ),
-                child: Text(
-                  'Login',
-                  style: GoogleFonts.getFont("Nunito Sans",
-                  fontSize: 16,
-                  color:AppColors.White,
-                  letterSpacing: 0.2),
-                ),
-              ),
+              )
           ],
         ),
       ),
